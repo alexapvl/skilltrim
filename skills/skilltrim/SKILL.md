@@ -9,6 +9,8 @@ skilltrim decides which installed skills an agent can see. This skill decides wh
 
 Canonical skill files are never written straight into `~/.cursor/skills`, `~/.claude/skills`, or `~/.agents/skills`. Those directories are links.
 
+Gemini CLI and Antigravity read `~/.agents/skills`, so they follow the `codex` agent. Skills in `~/.gemini/` folders are not managed by skilltrim.
+
 ## Before writing
 
 1. Run `skilltrim list --full` and read each skill's name and description. Compare the request at that level. Do not diff whole `SKILL.md` bodies.
