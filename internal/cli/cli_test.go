@@ -278,7 +278,7 @@ func TestCLIProjectGroupAddHidesSkillGlobally(t *testing.T) {
 
 func TestVersionIsBare(t *testing.T) {
 	code, stdout := run(t, "--version")
-	if code != 0 || stdout != "0.1.0\n" {
+	if code != 0 || stdout != "0.2.0\n" {
 		t.Fatalf("version code = %d: %q", code, stdout)
 	}
 }

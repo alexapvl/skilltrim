@@ -43,7 +43,7 @@ The installer downloads the binary matching your OS and architecture, verifies i
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/alexapvl/skilltrim/main/install.sh \
-  | SKILLTRIM_INSTALL_DIR="$HOME/bin" SKILLTRIM_VERSION=v0.1.0 sh
+  | SKILLTRIM_INSTALL_DIR="$HOME/bin" SKILLTRIM_VERSION=v0.2.0 sh
 ```
 
 Go developers can install directly:
