@@ -29,6 +29,8 @@ Early development. Codex, Claude Code, Cursor, and OpenCode paths are supported 
 
 skilltrim currently manages filesystem skills in each configured `skills_dir`. Harness-managed built-ins and plugin-bundled skills remain under their harness or plugin manager and are not included in skilltrim's context totals.
 
+Gemini CLI and Antigravity (the app and the `agy` CLI) read `~/.agents/skills` and a project's `.agents/skills`, so they follow the `codex` agent and cannot be trimmed separately. Skills linked into their own folders (`~/.gemini/skills`, `~/.gemini/config/skills`, or the legacy `~/.gemini/antigravity/skills`) are added on top of that set and are not managed by skilltrim. See the [Antigravity skills](https://antigravity.google/docs/skills), [Antigravity customization discovery](https://antigravity.google/docs/customization-discovery), and [Gemini CLI skills](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md) docs.
+
 ## Install
 
 Install the latest macOS or Linux release without Go:
